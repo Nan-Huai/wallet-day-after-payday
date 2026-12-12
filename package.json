@@ -1,0 +1,1 @@
+{"description":"A wallet's one honest line the day after payday, naming the rent, the pillow, and the brother who emptied it.","engines":{"node":">=22.18"},"license":"MIT","name":"wallet-entry","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
